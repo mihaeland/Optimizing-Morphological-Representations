@@ -21,10 +21,12 @@ Paper: https://hal.science/hal-05112110v2
 
 
 
-Citation
+## Citation:
+
+
 If you find the code useful in your research, please cite:
 
-
+```bibtex
 @article{dimitrova2026optimizing,
   title={Optimizing morphological representations: Robustness to initialization and gradient sparsity},
   author={Dimitrova, Mihaela and Blusseau, Samy and Velasco-Forero, Santiago},
@@ -35,7 +37,9 @@ If you find the code useful in your research, please cite:
   year={2026},
   publisher={Springer}
 }
+```
 
+```bibtex
 @inproceedings{dimitrova2025learning,
   title={Learning morphological representations of image transformations: Influence of initialization and layer differentiability},
   author={Dimitrova, Mihaela and Blusseau, Samy and Velasco-Forero, Santiago},
@@ -44,8 +48,9 @@ If you find the code useful in your research, please cite:
   year={2025},
   organization={Springer}
 }
+```
 
-
+```bibtex
 @article{dimitrova2026morphological,
   title={Morphological Representations for Learning Image Operators: A Review},
   author={Dimitrova, Mihaela and Blusseau, Samy and Velasco-Forero, Santiago},
@@ -56,3 +61,4 @@ If you find the code useful in your research, please cite:
   year={2026},
   publisher={Springer}
 }
+```
