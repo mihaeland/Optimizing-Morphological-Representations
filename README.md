@@ -17,3 +17,42 @@ Mihaela Dimitrova, Samy Blusseau and Santiago Velasco-Forero
 DGMM, 2025
 
 Paper: https://hal.science/hal-05112110v2
+
+
+
+
+Citation
+If you find the code useful in your research, please cite:
+
+
+@article{dimitrova2026optimizing,
+  title={Optimizing morphological representations: Robustness to initialization and gradient sparsity},
+  author={Dimitrova, Mihaela and Blusseau, Samy and Velasco-Forero, Santiago},
+  journal={Journal of Mathematical Imaging and Vision},
+  volume={68},
+  number={4},
+  pages={55},
+  year={2026},
+  publisher={Springer}
+}
+
+@inproceedings{dimitrova2025learning,
+  title={Learning morphological representations of image transformations: Influence of initialization and layer differentiability},
+  author={Dimitrova, Mihaela and Blusseau, Samy and Velasco-Forero, Santiago},
+  booktitle={International Conference on Discrete Geometry and Mathematical Morphology},
+  pages={371--383},
+  year={2025},
+  organization={Springer}
+}
+
+
+@article{dimitrova2026morphological,
+  title={Morphological Representations for Learning Image Operators: A Review},
+  author={Dimitrova, Mihaela and Blusseau, Samy and Velasco-Forero, Santiago},
+  journal={Journal of Mathematical Imaging and Vision},
+  volume={68},
+  number={5},
+  pages={70},
+  year={2026},
+  publisher={Springer}
+}
