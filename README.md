@@ -21,7 +21,7 @@ Paper: https://hal.science/hal-05112110v2
 
 
 
-## Citation:
+## Citation
 
 
 If you find the code useful in your research, please cite:
